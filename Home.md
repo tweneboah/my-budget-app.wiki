@@ -1,4 +1,6 @@
-# Configuring package.json
+# 1. Server and DB Connection
+
+## Configuring package.json
 [Commit Link](https://github.com/tweneboah/iBudget-app/commit/4003c08f3564776a8e0764d0418dbf39df28d9eb)
 ```javascript
 {
